@@ -15,6 +15,9 @@ Real-time leaderboard monitoring for iQuHACK 2026 quantum computing competition.
 # Install dependencies
 pip install requests matplotlib pandas numpy
 
+# Set API key
+export IQUHACK_API_KEY=your_api_key
+
 # Run the monitor
 python watch.py
 
