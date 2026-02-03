@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="refresh" content="300">
+    <title>WatchBoard - iQuHACK 2026</title>
+    <style>
+        :root {
+            --bg: #0f172a;
+            --card: #1e293b;
+            --text: #f8fafc;
+            --accent: #38bdf8;
+        }
+
+        body {
+            font-family: 'Inter', -apple-system, sans-serif;
+            background-color: var(--bg);
+            color: var(--text);
+            margin: 0;
+            padding: 20px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        header {
+            width: 100%;
+            max-width: 1200px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 30px;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+            padding-bottom: 10px;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 1200px;
+        }
+
+        .summary-card {
+            background: var(--card);
+            border-radius: 12px;
+            padding: 20px;
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+            margin-bottom: 40px;
+        }
+
+        .summary-card img {
+            width: 100%;
+            height: auto;
+            border-radius: 8px;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+            gap: 20px;
+        }
+
+        .plot-card {
+            background: var(--card);
+            border-radius: 12px;
+            padding: 15px;
+            transition: transform 0.2s;
+        }
+
+        .plot-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .plot-card img {
+            width: 100%;
+            height: auto;
+            border-radius: 6px;
+            cursor: pointer;
+            transition: opacity 0.2s;
+        }
+
+        .plot-card img:hover {
+            opacity: 0.9;
+        }
+
+        .plot-card h3 {
+            margin: 10px 0 5px 0;
+            font-size: 1rem;
+            color: var(--accent);
+        }
+
+        .badge {
+            background: var(--accent);
+            color: var(--bg);
+            padding: 2px 8px;
+            border-radius: 4px;
+            font-size: 0.75rem;
+            font-weight: bold;
+        }
+
+        .countdown {
+            font-size: 0.875rem;
+            opacity: 0.7;
+        }
+
+        /* Lightbox Style */
+        #lightbox {
+            display: none;
+            position: fixed;
+            z-index: 1000;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.95);
+            justify-content: center;
+            align-items: center;
+            cursor: pointer;
+        }
+
+        #lightbox img {
+            max-width: 95%;
+            max-height: 95%;
+            object-fit: contain;
+            border-radius: 8px;
+            box-shadow: 0 0 50px rgba(0, 0, 0, 0.5);
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <div>
+            <h1 style="margin:0; font-size: 1.5rem;">WatchBoard <span style="font-weight: 300; opacity: 0.6;">iQuHACK
+                    2026</span></h1>
+            <p style="margin:5px 0 0 0; font-size: 0.875rem;">Monitoring Team: <strong>AHaHa</strong></p>
+        </div>
+        <div class="countdown" id="timer">Refreshing in 5:00</div>
+    </header>
+
+    <div class="container">
+        <div class="summary-card">
+            <h2 style="margin-top:0;">Global Summary</h2>
+            <img src="plots/all_challenges_summary.png" alt="All Challenges Summary" onclick="openLightbox(this.src)"
+                style="cursor:pointer">
+        </div>
+
+        <style>
+            .stats-card {
+                background: var(--card);
+                border-radius: 12px;
+                padding: 20px;
+                margin-bottom: 40px;
+            }
+
+            .stats-table {
+                width: 100%;
+                border-collapse: collapse;
+                margin-top: 15px;
+            }
+
+            .stats-table th,
+            .stats-table td {
+                text-align: left;
+                padding: 12px;
+                border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+            }
+
+            .stats-table th {
+                color: var(--accent);
+                font-size: 0.8rem;
+                text-transform: uppercase;
+                letter-spacing: 0.05em;
+            }
+
+            .stats-table tr:hover {
+                background: rgba(255, 255, 255, 0.02);
+            }
+
+            .highlight-ahaha {
+                background: rgba(56, 189, 248, 0.1);
+                border-left: 4px solid var(--accent);
+            }
+        </style>
+
+        <div class="stats-card">
+            <h2 style="margin-top:0;">Team Standings</h2>
+            <table class="stats-table" id="team-stats-table">
+                <thead>
+                    <tr>
+                        <th>Rank</th>
+                        <th>Team Name</th>
+                        <th>Pareto Fronts</th>
+                        <th>Challenges</th>
+                        <th>Total Submissions</th>
+                    </tr>
+                </thead>
+                <tbody id="stats-body">
+                    <!-- Loaded via JS -->
+                </tbody>
+            </table>
+        </div>
+
+        <h2 style="margin-bottom:20px;">Individual Challenges</h2>
+        <div class="grid">
+            <div class="plot-card">
+                <h3>Challenge 1</h3><img src="plots/challenge_1.png" onclick="openLightbox(this.src)">
+            </div>
+            <div class="plot-card">
+                <h3>Challenge 2</h3><img src="plots/challenge_2.png" onclick="openLightbox(this.src)">
+            </div>
+            <div class="plot-card">
+                <h3>Challenge 3</h3><img src="plots/challenge_3.png" onclick="openLightbox(this.src)">
+            </div>
+            <div class="plot-card">
+                <h3>Challenge 4</h3><img src="plots/challenge_4.png" onclick="openLightbox(this.src)">
+            </div>
+            <div class="plot-card">
+                <h3>Challenge 5</h3><img src="plots/challenge_5.png" onclick="openLightbox(this.src)">
+            </div>
+            <div class="plot-card">
+                <h3>Challenge 6</h3><img src="plots/challenge_6.png" onclick="openLightbox(this.src)">
+            </div>
+            <div class="plot-card">
+                <h3>Challenge 7</h3><img src="plots/challenge_7.png" onclick="openLightbox(this.src)">
+            </div>
+            <div class="plot-card">
+                <h3>Challenge 8</h3><img src="plots/challenge_8.png" onclick="openLightbox(this.src)">
+            </div>
+            <div class="plot-card">
+                <h3>Challenge 9</h3><img src="plots/challenge_9.png" onclick="openLightbox(this.src)">
+            </div>
+            <div class="plot-card">
+                <h3>Challenge 10</h3><img src="plots/challenge_10.png" onclick="openLightbox(this.src)">
+            </div>
+            <div class="plot-card">
+                <h3>Challenge 11</h3><img src="plots/challenge_11.png" onclick="openLightbox(this.src)">
+            </div>
+        </div>
+    </div>
+
+    <!-- Lightbox Element -->
+    <div id="lightbox" onclick="closeLightbox()">
+        <img id="lightbox-img" src="">
+    </div>
+
+    <script>
+        // Countdown
+        let timeLeft = 300;
+        const timerElement = document.getElementById('timer');
+        setInterval(() => {
+            if (timeLeft <= 0) {
+                location.reload();
+                return;
+            }
+            timeLeft--;
+            const mins = Math.floor(timeLeft / 60);
+            const secs = timeLeft % 60;
+            timerElement.textContent = `Refreshing in ${mins}:${secs.toString().padStart(2, '0')}`;
+        }, 1000);
+
+        // Lightbox
+        function openLightbox(src) {
+            const lb = document.getElementById('lightbox');
+            const img = document.getElementById('lightbox-img');
+            img.src = src;
+            lb.style.display = 'flex';
+        }
+
+        function closeLightbox() {
+            document.getElementById('lightbox').style.display = 'none';
+        }
+
+        // Close on ESC
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape') closeLightbox();
+        });
+        // Load Stats
+        async function loadStats() {
+            try {
+                const response = await fetch('data/team_stats.json');
+                const data = await response.json();
+                const body = document.getElementById('stats-body');
+                body.innerHTML = '';
+
+                data.forEach((item, index) => {
+                    const tr = document.createElement('tr');
+                    if (item.team.toLowerCase() === 'ahaha') tr.className = 'highlight-ahaha';
+
+                    tr.innerHTML = `
+                        <td style="opacity: 0.5;">${index + 1}</td>
+                        <td style="font-weight: bold;">${item.team}</td>
+                        <td><span class="badge">${item.pareto}</span></td>
+                        <td>${item.challenges}</td>
+                        <td>${item.submissions}</td>
+                    `;
+                    body.appendChild(tr);
+                });
+            } catch (e) {
+                console.error("Failed to load stats", e);
+            }
+        }
+        loadStats();
+    </script>
+</body>
+
+</html>

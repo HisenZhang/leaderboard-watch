@@ -1,0 +1,356 @@
+[
+    {
+        "team": "AHaHa",
+        "pareto": 11,
+        "challenges": 11,
+        "submissions": 55
+    },
+    {
+        "team": "Blochsquad",
+        "pareto": 11,
+        "challenges": 11,
+        "submissions": 52
+    },
+    {
+        "team": "QOUN",
+        "pareto": 11,
+        "challenges": 11,
+        "submissions": 35
+    },
+    {
+        "team": "Quanten",
+        "pareto": 11,
+        "challenges": 11,
+        "submissions": 35
+    },
+    {
+        "team": "ElixirBros",
+        "pareto": 10,
+        "challenges": 11,
+        "submissions": 97
+    },
+    {
+        "team": "DiracDelta",
+        "pareto": 10,
+        "challenges": 11,
+        "submissions": 20
+    },
+    {
+        "team": "BAASSS",
+        "pareto": 9,
+        "challenges": 11,
+        "submissions": 48
+    },
+    {
+        "team": "collective qubits",
+        "pareto": 8,
+        "challenges": 11,
+        "submissions": 64
+    },
+    {
+        "team": "Five Tiger Generals",
+        "pareto": 8,
+        "challenges": 11,
+        "submissions": 19
+    },
+    {
+        "team": "T1",
+        "pareto": 8,
+        "challenges": 11,
+        "submissions": 14
+    },
+    {
+        "team": "Owadio",
+        "pareto": 8,
+        "challenges": 9,
+        "submissions": 49
+    },
+    {
+        "team": "roman_kangaroos",
+        "pareto": 7,
+        "challenges": 11,
+        "submissions": 49
+    },
+    {
+        "team": "Subatomic Saucepans",
+        "pareto": 7,
+        "challenges": 11,
+        "submissions": 47
+    },
+    {
+        "team": "Team Entangled Pentad",
+        "pareto": 6,
+        "challenges": 11,
+        "submissions": 30
+    },
+    {
+        "team": "Vitalii Yarmus",
+        "pareto": 6,
+        "challenges": 10,
+        "submissions": 51
+    },
+    {
+        "team": "chiba",
+        "pareto": 6,
+        "challenges": 10,
+        "submissions": 31
+    },
+    {
+        "team": "Xuantum",
+        "pareto": 6,
+        "challenges": 9,
+        "submissions": 32
+    },
+    {
+        "team": "ExactSynthesis",
+        "pareto": 6,
+        "challenges": 8,
+        "submissions": 18
+    },
+    {
+        "team": "QuantSparks",
+        "pareto": 5,
+        "challenges": 11,
+        "submissions": 22
+    },
+    {
+        "team": "Heterotic",
+        "pareto": 4,
+        "challenges": 11,
+        "submissions": 43
+    },
+    {
+        "team": "RAIT Enterprise",
+        "pareto": 4,
+        "challenges": 11,
+        "submissions": 32
+    },
+    {
+        "team": "Entangled Entities",
+        "pareto": 4,
+        "challenges": 11,
+        "submissions": 20
+    },
+    {
+        "team": "kubits",
+        "pareto": 4,
+        "challenges": 11,
+        "submissions": 20
+    },
+    {
+        "team": "QuibteerX",
+        "pareto": 3,
+        "challenges": 11,
+        "submissions": 55
+    },
+    {
+        "team": "SuperQuhack",
+        "pareto": 3,
+        "challenges": 11,
+        "submissions": 38
+    },
+    {
+        "team": "Superposition Squad",
+        "pareto": 3,
+        "challenges": 10,
+        "submissions": 47
+    },
+    {
+        "team": "T-Gate-Keepers",
+        "pareto": 3,
+        "challenges": 3,
+        "submissions": 6
+    },
+    {
+        "team": "Quisdom",
+        "pareto": 2,
+        "challenges": 11,
+        "submissions": 39
+    },
+    {
+        "team": "Muhammad Amin Karimov",
+        "pareto": 2,
+        "challenges": 11,
+        "submissions": 18
+    },
+    {
+        "team": "MQuties",
+        "pareto": 2,
+        "challenges": 11,
+        "submissions": 18
+    },
+    {
+        "team": "Nirvana",
+        "pareto": 2,
+        "challenges": 9,
+        "submissions": 18
+    },
+    {
+        "team": "QuanTech",
+        "pareto": 2,
+        "challenges": 8,
+        "submissions": 9
+    },
+    {
+        "team": "qiya",
+        "pareto": 2,
+        "challenges": 7,
+        "submissions": 20
+    },
+    {
+        "team": "bellstate",
+        "pareto": 2,
+        "challenges": 3,
+        "submissions": 4
+    },
+    {
+        "team": "DiracWave",
+        "pareto": 2,
+        "challenges": 2,
+        "submissions": 15
+    },
+    {
+        "team": "riksi",
+        "pareto": 2,
+        "challenges": 2,
+        "submissions": 3
+    },
+    {
+        "team": "Quforge",
+        "pareto": 1,
+        "challenges": 11,
+        "submissions": 38
+    },
+    {
+        "team": "QHacker",
+        "pareto": 1,
+        "challenges": 11,
+        "submissions": 36
+    },
+    {
+        "team": "FluxQuapacitors",
+        "pareto": 1,
+        "challenges": 11,
+        "submissions": 27
+    },
+    {
+        "team": "Quackers",
+        "pareto": 1,
+        "challenges": 11,
+        "submissions": 24
+    },
+    {
+        "team": "dotQ",
+        "pareto": 1,
+        "challenges": 11,
+        "submissions": 20
+    },
+    {
+        "team": "ALPHAQ",
+        "pareto": 1,
+        "challenges": 11,
+        "submissions": 14
+    },
+    {
+        "team": "CanQbit",
+        "pareto": 1,
+        "challenges": 8,
+        "submissions": 9
+    },
+    {
+        "team": "SOLO Player",
+        "pareto": 1,
+        "challenges": 6,
+        "submissions": 8
+    },
+    {
+        "team": "QOTiki",
+        "pareto": 1,
+        "challenges": 5,
+        "submissions": 8
+    },
+    {
+        "team": "Menna Magdy Awad",
+        "pareto": 1,
+        "challenges": 4,
+        "submissions": 7
+    },
+    {
+        "team": "Blair Quantum Club",
+        "pareto": 1,
+        "challenges": 3,
+        "submissions": 3
+    },
+    {
+        "team": "Qapivara",
+        "pareto": 1,
+        "challenges": 1,
+        "submissions": 6
+    },
+    {
+        "team": "ya.quantum",
+        "pareto": 0,
+        "challenges": 11,
+        "submissions": 22
+    },
+    {
+        "team": "WAKANDA'S VISION",
+        "pareto": 0,
+        "challenges": 11,
+        "submissions": 12
+    },
+    {
+        "team": "Teleporters",
+        "pareto": 0,
+        "challenges": 6,
+        "submissions": 8
+    },
+    {
+        "team": "Quantum superheroes",
+        "pareto": 0,
+        "challenges": 6,
+        "submissions": 7
+    },
+    {
+        "team": "QuyHacks",
+        "pareto": 0,
+        "challenges": 4,
+        "submissions": 17
+    },
+    {
+        "team": "Qubitsolo",
+        "pareto": 0,
+        "challenges": 4,
+        "submissions": 4
+    },
+    {
+        "team": "Schrodinner time",
+        "pareto": 0,
+        "challenges": 2,
+        "submissions": 2
+    },
+    {
+        "team": "Earth-Quake",
+        "pareto": 0,
+        "challenges": 1,
+        "submissions": 1
+    },
+    {
+        "team": "yash",
+        "pareto": 0,
+        "challenges": 1,
+        "submissions": 1
+    },
+    {
+        "team": "Nesrine Abdelhak",
+        "pareto": 0,
+        "challenges": 1,
+        "submissions": 1
+    },
+    {
+        "team": "arda bozo",
+        "pareto": 0,
+        "challenges": 1,
+        "submissions": 1
+    }
+]
